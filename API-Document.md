@@ -1,5 +1,5 @@
 # search_product
-### /product/search?q={keyword}
+**/product/search?q={keyword}**
 ##### Input
 ```
 -
@@ -37,7 +37,7 @@
 ***
 
 # get_product
-### /product/{productId}
+**/product/{productId}**
 ##### Input
 ```
 -
@@ -60,7 +60,7 @@
 ***
 
 # add_basket
-### /basket
+**/basket**
 ##### Input
 ```json
 {
@@ -80,7 +80,7 @@
 ***
 
 # get_basket
-### /basket/{userId}
+**/basket/{userId}**
 ##### Input
 ```
 -
@@ -104,7 +104,7 @@
 ***
 
 # get_address
-### /address/{userId}
+**/address/{userId}**
 ##### Input
 ```
 -
@@ -126,7 +126,7 @@
 ***
 
 # checkout
-### /checkout
+**/checkout**
 ##### Input
 ```json
 {
@@ -150,7 +150,7 @@
 ***
 
 # order_summary
-### /order/summary/{orderId}
+**/order/summary/{orderId}**
 ##### Input
 ```
 -
